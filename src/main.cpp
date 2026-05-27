@@ -82,7 +82,7 @@ bool  emergenciaActiva = false; // Controla si el LED debe parpadear
 void setup() {
     Serial.begin(115200);
     pinMode(PIN_LED, OUTPUT);
-
+//wifi  wifiiiiiiiiiiiiiiiiiiiiiiiiiii
     // I2C con pines del XIAO ESP32-S3
     Wire.begin(5, 6); // SDA=GPIO5, SCL=GPIO6
     // I2C con pines del XIAO ESP32-C3
