@@ -82,11 +82,11 @@ bool  emergenciaActiva = false; // Controla si el LED debe parpadear
 void setup() {
     Serial.begin(115200);
     pinMode(PIN_LED, OUTPUT);
-//wifi  wifiiiiiiiiiiiiiiiiiiiiiiiiiii
+//wifi  wifiiiiiiiiiiiiiiiiiiiiiiiiiii-1
     // I2C con pines del XIAO ESP32-S3
     Wire.begin(5, 6); // SDA=GPIO5, SCL=GPIO6
     // I2C con pines del XIAO ESP32-C3
-    Wire.begin(6, 7); // SDA=GPIO5, SCL=GPIO6
+    //Wire.begin(6, 7); // SDA=GPIO5, SCL=GPIO6
     if (!mpu.begin()) {
         Serial.println("❌ Error: MPU6050 no detectado");
         while (1);
